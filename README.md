@@ -17,7 +17,7 @@ Right now I'm preparing for **Google Summer of Code 2027** and learning how real
 | [stickman.-io (Paper Fury)](https://github.com/loharswapnil807-source/stickman.-io) | A typing beat 'em up browser game. Type words to attack. Your keyboard, their problem. | Vanilla JS, Canvas 2D, Web Audio | [Play](https://loharswapnil807-source.github.io/stickman.-io/) · [itch.io](https://arc-4585.itch.io/paper-fury) |
 | [The Continuum of Time](https://github.com/loharswapnil807-source/continuum-of-time) | A cinematic Three.js watchmaking experience exploring Swiss heritage and Indian mechanical legacy. | Three.js, Vite, Web Audio | [Explore](https://loharswapnil807-source.github.io/continuum-of-time/) |
 | [portfolio-3d](https://github.com/loharswapnil807-source/portfolio-3d) | Immersive scroll-driven 3D portfolio with a procedural "Silicon Journey" environment. | Three.js, GSAP, Vite | [View](https://loharswapnil807-source.github.io/portfolio-3d/) |
-| [portfolio](https://github.com/loharswapnil807-source/portfolio) | Clean hand-coded portfolio — plain HTML/CSS, no frameworks, no AI tools. | HTML, CSS, JS | — |
+| [portfolio](https://github.com/loharswapnil807-source/portfolio) | Clean hand-coded portfolio — plain HTML/CSS, no frameworks, no AI tools. | HTML, CSS, JS | [View](https://loharswapnil807-source.github.io/portfolio/) |
 | [jarvis-command-bridge](https://github.com/loharswapnil807-source/jarvis-command-bridge) | Zero-dependency cinematic Canvas UI with four themes and a Docker setup. | Vanilla JS, Canvas 2D, Node | — |
 | [Cake-Shop](https://github.com/loharswapnil807-source/Cake-Shop) | My first project on GitHub — hand-coded HTML/CSS, kept as-is because that's where it started. | HTML, CSS | — |
 
