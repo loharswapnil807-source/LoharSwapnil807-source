@@ -38,4 +38,4 @@ Right now I'm preparing for **Google Summer of Code 2027** and learning how real
 
 ## License
 
-Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Released under the [MIT License](LICENSE).
