@@ -35,3 +35,7 @@ Right now I'm preparing for **Google Summer of Code 2027** and learning how real
 - **See all repositories:** [github.com/loharswapnil807-source?tab=repositories](https://github.com/loharswapnil807-source?tab=repositories)
 
 > "Build from first principles, document everything, and keep the first project around to remember where it started."
+
+## License
+
+Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
